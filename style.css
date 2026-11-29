@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+
+body {
+    background-color:#08111F;
+    color:#edf4ff;
+    font-family:Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+.topbar{
+    background-color:#111f34;
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:20px;
+    padding:15px 4%;
+    border-bottom: 1px solid #2a3d59;
+}
+
+.brand{
+    display:flex;
+    align-items:center ;
+    gap:12px;
+}
+
+.brand-logo{
+    width: 50px;
+    height:50px;
+    background-color:#287ee8;
+    color:whitesmoke;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 10%;
+}
+.brand h1{
+    color:#54a5ff;
+    letter-spacing: 3px;
+}
+.brand p {
+    color:#91a8c5;
+    font-size: 9px;
+}
+nav{
+    display: flex;
+    gap:20px;
+}
+
+nav a{
+    color:#aebed3;
+    font-size: 13px;
+    text-decoration: none;
+}
+nav a:hover{
+    color:#54a5ff;
+}
+
+.header-right{
+    display:flex;
+    align-items: center;
+    gap:8px;
+    color:#39d6a0;
+    font-size: 11px;
+}
+
+.online-dot{
+    width: 9px;
+    height:9px ;
+    background-color: #39d6a0;
+    border-radius: 50%;
+}
+ 
+#clock{
+    color:white;
+    margin-left: 10px;
+    font-family: monospace;
+    
+}
+button {
+    background-color: #287ee8;
+    color: white;
+    border: 0;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background: #1765c3;
+
+}
+
+footer{
+    height:40px;
+    background-color: #0f4597;
+    color:#edf4ff;
+    text-align:center;
+    border:1px solid #54a5ff;
+    padding:15px;
+    font-size:12px;
+}
+
+.page{
+    padding: 40px 5%;
+}
+
+.page h2{
+    margin-bottom:10px;
+}
+
+.page p{
+    margin-bottom:20px;
+    color: #91a8c5
+}
+ 
+.kpi-grid{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom:25px;
+}
+
+.kpi-card{
+    padding: 22px;
+    background:#14243a;
+    border:1px solid #2a4262;
+    border-radius:12px;
+}
+.kpi-card span{
+    color:skyblue;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+.kpi-card h2{
+    color: #54a5ff;
+    font-size: 25px;
+    margin: 14px 0 8px;
+}
+.kpi-card p{
+    color: #91a8c5;
+    font-size:12px;
+}
+.kpi-card:hover{
+    border-color: #54a5ff;
+    transform:translateY(-3px);
+}
